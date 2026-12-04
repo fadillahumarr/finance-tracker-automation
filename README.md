@@ -121,6 +121,8 @@ finance_tracker_automation/
 │   └── finance_api.py
 │
 ├── SKILL.md
+|
+├── finance_tracker.xlsx
 ```
 
 ## Setup Requirements
